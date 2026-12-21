@@ -1,2 +1,79 @@
 <!doctype html>
-<html lang="zh-Hans"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>于我而言</title><meta name="description" content="一个用于展示项目进展、想法和下一步计划的项目主页。"/><link rel="icon" type="image/svg+xml" href="./favicon.svg"/><link rel="stylesheet" href="./styles.css"/></head><body><main class="site-shell"><section class="hero-section" aria-labelledby="site-title"><div class="hero-copy"><p class="eyebrow">Project Home</p><h1 id="site-title">于我而言</h1><p class="hero-text">一个用于承载项目进展、想法和成果的清爽主页。先把核心信息立起来， 后续可以继续扩展成任务看板、作品展示或协作入口。</p><div class="hero-actions" aria-label="Project quick facts"><a href="#progress" class="primary-action">查看项目进展</a><a href="#next" class="secondary-action">下一步计划</a></div></div><div class="project-card" aria-label="Project status summary"><div class="card-topline"><span>当前状态</span><strong>搭建中</strong></div><div class="progress-ring" aria-hidden="true"><span>42%</span></div><div class="status-grid"><div><span>目标</span><strong>主页上线</strong></div><div><span>节奏</span><strong>持续迭代</strong></div></div></div></section><section class="content-band" id="progress"><div class="section-heading"><p class="eyebrow">Progress</p><h2>这个项目会先把重要信息聚拢起来。</h2></div><div class="focus-list"><article class="focus-item"><span aria-hidden="true"></span><p>清楚表达这个项目正在解决什么问题</p></article><article class="focus-item"><span aria-hidden="true"></span><p>把重要进展放在一个容易浏览的位置</p></article><article class="focus-item"><span aria-hidden="true"></span><p>为后续扩展成作品集、看板或项目文档留好空间</p></article></div></section><section class="timeline-section" id="next"><div class="section-heading compact"><p class="eyebrow">Roadmap</p><h2>从一个可分享的项目首页开始。</h2></div><div class="timeline"><article class="timeline-card"><time>现在</time><h3>方向确认</h3><p>整理项目的目标、节奏和当前优先级。</p></article><article class="timeline-card"><time>下一步</time><h3>内容完善</h3><p>补充项目故事、关键成果和可展示的素材。</p></article><article class="timeline-card"><time>准备中</time><h3>公开发布</h3><p>形成一个可以分享给伙伴、客户或团队成员的主页。</p></article></div></section></main></body></html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>于我 · 在选择中，慢慢读懂自己</title>
+<meta name="description" content="于我是一款生活选择支持工具。从一次真实的纠结出发，梳理需要与取舍，尝试下一步，再回看什么适合自己。">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./styles.css">
+<script defer src="./yuwo.js"></script>
+</head>
+<body id="top">
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="pen" viewBox="0 0 24 24"><path d="m4 16 12.7-12.7a2.8 2.8 0 0 1 4 4L8 20l-5 1zm10.5-10 4 4M14 21h7"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6v14"/></symbol>
+<symbol id="case" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="3"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 12q10 4 20 0m-10 1v3"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 4 13C-2 6 6 0 12 6c6-6 14 0 8 7Z"/></symbol>
+<symbol id="leaf" viewBox="0 0 24 24"><path d="M6 18C-1 2 16 7 21 2c1 14-4 21-15 16zm-3 4 12-12"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="./favicon.svg" alt="" width="42" height="42">于我</a>
+<nav id="navigation" aria-label="页面导览">
+<a href="#about">认识于我</a><a href="#stories">情境示例</a><a href="#gains">可能的收获</a>
+</nav>
+<a href="#join" class="btn join">如何加入</a>
+<button id="toggle" aria-label="导航菜单" aria-expanded="false" aria-controls="navigation"><svg class="ico" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button>
+</div></header>
+<main>
+<section class="hero" id="about">
+<div class="land"></div>
+<div class="wrap">
+<h1>在选择中，<br>慢慢<span>读懂自己<svg viewBox="0 0 250 16" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13Q91 -2 245 8Q120 3 8 14" fill="none" stroke="#ef9952" stroke-width="3.7" stroke-linecap="round"/></svg></span>。</h1>
+<p>于我是一款生活选择支持工具。<br>从眼前的纠结出发，理清取舍，<br class="small">试一试，再回看什么适合自己。</p>
+<div class="actions"><button class="btn primary" data-do="own"><svg class="ico"><use href="#pen"/></svg><span class="start">开始一次探索</span></button>
+<a class="btn soft" href="#stories"><svg class="ico"><use href="#book"/></svg>看看示例</a></div>
+</div>
+</section>
+<section class="wrap stories" id="stories">
+<div class="line"><h2>你也有过这样的纠结吗？</h2><span>以下为虚构示例，点击查看梳理过程</span></div>
+<div class="tiles">
+<button class="tile" data-story="0"><span><svg class="ico"><use href="#case"/></svg>职业发展</span><strong>要不要离开<br>这份稳定的工作？</strong></button>
+<button class="tile" data-story="1"><span><svg class="ico"><use href="#heart"/></svg>亲密关系</span><strong>我们准备好<br>搬到一起住了吗？</strong></button>
+<button class="tile" data-story="2"><span><svg class="ico"><use href="#leaf"/></svg>生活节奏</span><strong>难得的周末，<br>留给自己还是家人？</strong></button>
+</div>
+</section>
+<section class="wrap gains" id="gains">
+<img loading="lazy" src="./yuwo-notebook.jpg" width="1080" height="1080" alt="湖边的窗台上，摊开一本等待记录的笔记本">
+<div>
+<h2>每一次选择，能留下什么？</h2>
+<p>做决定时，我们常问别人会怎么选。于我想陪你从自己的经历里找线索，慢慢弄清楚，什么样的日子更适合你。</p>
+<details open><summary>听清自己的需要</summary><p>比如，想换工作，可能是想多学点东西，也可能只是想准时回家。把事实、别人的期待和自己的需要分开，才容易看出，哪些条件值得坚持。</p></details>
+<details><summary>找到可以先试的一步</summary><p>还拿不准要不要离职？可以先和新团队聊聊真实的工作节奏。把几个走法和各自的代价放在一起，你可以决定、先试试，也可以等重要的信息齐了再选。</p></details>
+<details><summary>让这次经历帮到下一次</summary><p>试过之后，对照当初的担心和实际发生的事。也许你发现，比起通勤长短，能不能自己安排时间更重要。下次换房时，可以重新问问自己，这条经验还适用吗？</p></details>
+</div>
+</section>
+<section id="join"><div class="wrap joinbody">
+<div><h2>如何加入于我？</h2>
+<p>现在可以直接在这里体验，无需注册或加入社群。带来一件正在犹豫的事，跟着问题写下你的想法，带走一张自己的选择卡。选择保存到本机后，试过再回来，写下新的发现。</p>
+<button class="btn primary" data-do="own"><svg class="ico"><use href="#pen"/></svg><span class="start">开始一次探索</span></button>
+<p class="note">目前仅开放网页体验。正式招募方式、时间与费用尚未确定。</p></div>
+<div class="plans"><h3>未来设想 · 尚未开放</h3>
+<h4>由你确认的长期个人档案</h4>
+<p>把多次选择、行动和反馈连起来。哪些认识值得保留，哪些已经改变，由你确认、修改或撤回。</p>
+<h4>按需选择的陪伴与交流</h4>
+<p>希望让你有机会和愿意倾听的人聊聊，或和有相似经历的人一起想办法。是否参与、分享多少，都由你决定。</p></div>
+</div></section>
+<section class="wrap faq">
+<h2>开始之前</h2>
+<div><details><summary>一定要得出答案吗？</summary><p>不用。弄清还缺哪些信息，或在什么条件下再考虑，也可以是这次探索的收获。于我不会打分、推荐唯一答案或替你下决定。</p></details>
+<details><summary>我的内容会保存在哪里？</summary><p>填写内容只在当前页面处理。刷新或关闭后可能丢失。你可以主动保存一份记录到当前浏览器，或下载为文本。浏览器记录不会跨设备同步，共用设备请谨慎保存。回看需自己回来打开，没有自动提醒。</p></details>
+<details><summary>这是心理咨询吗？</summary><p>于我用于日常选择中的自我梳理，不提供心理咨询、诊断或治疗。当前体验按你的填写整理内容，没有 AI 分析或真人在线解读。</p></details></div>
+</section>
+</main>
+<footer><div class="wrap bar"><a class="brand" href="#top"><img src="./favicon.svg" width="34" height="34" alt="">于我</a><a href="#top">回到顶部</a></div></footer>
+<dialog aria-labelledby="heading"><div id="panel"></div></dialog>
+<noscript>启用 JavaScript 后可以打开示例和填写探索内容。</noscript>
+</body>
+</html>
